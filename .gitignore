@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env/
+
+# Output/media
+superluminal/output*/
+*.gif
+*.mp4
+
+# Jupyter
+.ipynb_checkpoints/
